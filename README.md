@@ -30,7 +30,7 @@ https://t.me/ryukimodsscreenshots/7
 
 ## Download Links and Changelog
 
-v2.3 https://github.com/reiryuki/Dolby-Atmos-Sony-Xperia-5-V-Magisk-Module
+v2.3 https://move2link.co/ec69a9e
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
