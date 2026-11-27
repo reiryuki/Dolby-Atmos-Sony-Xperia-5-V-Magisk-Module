@@ -30,6 +30,10 @@ https://t.me/ryukimodsscreenshots/7
 
 ## Download Links and Changelog
 
+v2.3 https://github.com/reiryuki/Dolby-Atmos-Sony-Xperia-5-V-Magisk-Module
+- Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+- Fix sepolicy denials in Android 17
+
 v2.2 https://move2link.co/5744d6e
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Prepare /storage/emulated/"$UID"/Android/data/$PKG/ directories
@@ -70,11 +74,6 @@ v1.5
 v1.4
 - Forgot to patch libdlbvol.so & libdlbpreg.so
 
-v1.3
-- Fix ZN7android8String16aSEOS0 function not found in some ROMs
-- Add libutils.so as system_support
-- Abort installation if fail to mount mirror system
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -96,6 +95,7 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 
@@ -113,10 +113,10 @@ Unsupported in some SDK 30 ROM or maybe it's just unsupported in SDK 30? I don't
 
 ## Credits and Contributors
 - @HuskyDG
-- https://t.me/viperatmos
-- https://t.me/androidryukimodsdiscussions
 - @HELLBOY017
 - @ahnet_h & bbn
+- https://t.me/viperatmos
+- https://t.me/androidryukimodsdiscussions
 - https://t.me/androidappsportdevelopment
 
 ## Sponsors and Donation
